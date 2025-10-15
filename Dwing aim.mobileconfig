@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.webClip.managed</string>
+      <key>PayloadDisplayName</key>
+      <string>Aim Aux</string>
+      <key>Label</key>
+      <string>Aim Aux</string>
+      <key>URL</key>
+      <string>https://aimaux.dojo.vip</string> <!-- Tu web o IPA launcher -->
+      <key>IsRemovable</key>
+      <true/>
+      <key>Icon</key>
+      <data>...base64 del ícono...</data>
+    </dict>
+  </array>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+  <key>PayloadIdentifier</key>
+  <string>com.dojo.aimaux</string>
+  <key>PayloadUUID</key>
+  <string>UUID-generado</string>
+  <key>PayloadDisplayName</key>
+  <string>Aim Aux Launcher</string>
+  <key>PayloadDescription</key>
+  <string>Instala Aim Aux para activar el ritual de head tricking en iOS.</string>
+</dict>
+</plist>
